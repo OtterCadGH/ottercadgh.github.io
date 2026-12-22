@@ -503,7 +503,35 @@ section{position:relative}.blk{padding:110px 0}
   <div class="join rv"><a class="btn buy" data-github href="#">Contribute on GitHub</a><a class="btn" data-discord href="#" hidden>Join the Discord</a></div>
 </div></section>
 
-<!-- 06 SPECIFICATIONS -->
+<!-- 06 COLORS -->
+<style>
+#colors{border-top:1px solid var(--line);scroll-margin-top:40px}
+.match{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.tone{background:radial-gradient(ellipse 90% 60% at 50% 36%,#34383d,#1b1e21 62%,var(--panel));border:1px solid var(--line);padding:26px 0 24px;display:flex;flex-direction:column}
+.tone.two{grid-column:span 2}
+.tone .pics{display:grid;grid-template-columns:1fr}.tone.two .pics{grid-template-columns:1fr 1fr;gap:16px}
+.tone figure{margin:0;text-align:center}
+.tone img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 72%,transparent 99%);mask-image:linear-gradient(#000 72%,transparent 99%)}
+.tone figcaption{font:500 12px/1.4 var(--mono);letter-spacing:.04em;color:#b4bcbf;margin-top:4px}
+.tone .name{border-top:1px solid var(--line2);margin:22px 22px 0;padding-top:18px}
+.tone h3{font-size:24px;font-weight:800;margin:0 0 8px}.tone p{margin:0;color:#a3acaf;font-size:15px}
+@media(max-width:900px){.match{grid-template-columns:1fr 1fr;gap:12px}.tone .name{margin-inline:16px}.tone h3{font-size:20px}}
+</style>
+<section class="blk" id="colors"><div class="wrap">
+  <p class="tag rv"><b>04</b> Colors</p>
+  <h2 class="rv">Matched to your calculator.</h2>
+  <p class="sub rv">Two housings carry the colors of the CX II and CX II CAS. All Black goes with the CX and CX CAS.</p>
+  <div class="match rv">
+    <div class="tone two"><div class="pics">
+      <figure><img src="assets/colors/cx.webp" width="800" height="860" loading="lazy" decoding="async" alt="All Black nLink on a TI-Nspire CX"><figcaption>TI-Nspire CX</figcaption></figure>
+      <figure><img src="assets/colors/cxcas.webp" width="800" height="860" loading="lazy" decoding="async" alt="All Black nLink on a TI-Nspire CX CAS"><figcaption>TI-Nspire CX CAS</figcaption></figure>
+    </div><div class="name"><h3>All Black</h3><p><span class="sw" aria-hidden="true"><i style="background:#2D2F2E"></i><i style="background:#A6A9AA"></i></span>Charcoal, for the CX and CX CAS</p></div></div>
+    <div class="tone"><div class="pics"><figure><img src="assets/colors/cx2.webp" width="800" height="860" loading="lazy" decoding="async" alt="White, black and blue nLink on a TI-Nspire CX II"><figcaption>TI-Nspire CX II</figcaption></figure></div><div class="name"><h3>CX II</h3><p><span class="sw" aria-hidden="true"><i style="background:#F3F4F3"></i><i style="background:#2D2F2E"></i><i style="background:#096CB7"></i></span>White, charcoal, blue</p></div></div>
+    <div class="tone"><div class="pics"><figure><img src="assets/colors/cx2cas.webp" width="800" height="860" loading="lazy" decoding="async" alt="Black and blue nLink on a TI-Nspire CX II CAS"><figcaption>TI-Nspire CX II CAS</figcaption></figure></div><div class="name"><h3>CX II CAS</h3><p><span class="sw" aria-hidden="true"><i style="background:#2D2F2E"></i><i style="background:#096CB7"></i></span>Charcoal, blue</p></div></div>
+  </div>
+</div></section>
+
+<!-- 07 SPECIFICATIONS -->
 <style>
 #specs{border-top:1px solid var(--line)}
 .sheet{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
@@ -514,7 +542,7 @@ section{position:relative}.blk{padding:110px 0}
 @media (max-width:820px){.sheet{grid-template-columns:1fr}}
 </style>
 <section class="blk" id="specs"><div class="wrap">
-  <p class="tag rv"><b>04</b> Specifications</p>
+  <p class="tag rv"><b>05</b> Specifications</p>
   <h2 class="rv">The numbers.</h2>
   <div class="sheet rv">
     <dl>
@@ -527,18 +555,15 @@ section{position:relative}.blk{padding:110px 0}
       <div class="r"><dt>Software</dt><dd>Open source, updates from the app</dd></div>
     </dl>
     <dl>
-      <h3>Housing, 3D printed to order</h3>
-      <div class="r"><dt>All Black</dt><dd><span class="sw"><i style="background:#2D2F2E"></i><i style="background:#2D2F2E"></i><i style="background:#A6A9AA"></i></span>Charcoal</dd></div>
-      <div class="r"><dt>CX II</dt><dd><span class="sw"><i style="background:#F3F4F3"></i><i style="background:#096CB7"></i><i style="background:#A6A9AA"></i></span>Ivory, marine blue</dd></div>
-      <div class="r"><dt>CX II CAS</dt><dd><span class="sw"><i style="background:#2D2F2E"></i><i style="background:#096CB7"></i><i style="background:#A6A9AA"></i></span>Charcoal, marine blue</dd></div>
       <h3>In the box</h3>
+      <div class="r"><dt>Housing</dt><dd>3D printed to order, <a href="#colors">three colors</a></dd></div>
       <div class="r"><dt>Included</dt><dd>nLink, ready for AI Chat</dd></div>
       <div class="r"><dt>You bring</dt><dd>A TI Nspire CX and Wi-Fi</dd></div>
     </dl>
   </div>
 </div></section>
 
-<!-- 07 FINAL SHOT -->
+<!-- 08 FINAL SHOT -->
 <style>
 #buy{border-top:1px solid var(--line);padding:0}
 .final{min-height:92svh;display:grid;place-items:center;text-align:center;padding:110px 22px;position:relative;background:radial-gradient(60% 50% at 50% 42%,color-mix(in srgb,var(--acc) 14%,transparent),transparent 70%)}
@@ -639,7 +664,7 @@ const FINAL_SHOT  = "";  // optional image for the last section, e.g. "assets/fi
 // =================================================
 const on=(sel,url)=>document.querySelectorAll(sel).forEach(a=>{if(url){a.href=url;a.rel="noopener";a.hidden=false}});
 on("[data-github]",GITHUB_URL);on("[data-discord]",DISCORD_URL);on("[data-kofi]",KOFI_URL);
-if(BUY_URL){on("[data-buy]",BUY_URL);document.querySelectorAll("[data-buy]").forEach(a=>a.textContent="Buy now");document.getElementById("buyNote").textContent="Made to order in three colours to match your calculator.";}
+if(BUY_URL){on("[data-buy]",BUY_URL);document.querySelectorAll("[data-buy]").forEach(a=>a.textContent="Buy now");document.getElementById("buyNote").textContent="Made to order in three colors to match your calculator.";}
 if(FINAL_SHOT){const s=document.getElementById("finalShot");s.style.display="";s.style.border="0";s.innerHTML=`<img src="${FINAL_SHOT}" alt="nLink plugged into a calculator" style="width:100%;height:100%;object-fit:contain">`;}
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
