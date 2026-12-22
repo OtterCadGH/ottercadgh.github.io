@@ -11,6 +11,7 @@
 
 ## Pages
 - [Home](https://ottercadgh.github.io/): what nternet-Link is, its apps, colors, specifications and FAQ
+- [Send files to a TI-Nspire](https://ottercadgh.github.io/upload/): free browser tool that copies .tns documents and nternet-Link apps to a TI-Nspire over USB, no install or account (Chrome or Edge)
 - [Wi-Fi on a TI-Nspire CX](https://ottercadgh.github.io/ti-nspire-wifi/): options compared, how setup works
 - [ChatGPT on a TI-Nspire CX](https://ottercadgh.github.io/ti-nspire-chatgpt/): what you need and which AI services work
 
@@ -45,6 +46,9 @@ It is coming soon, and the price has not been announced. Join the Discord to hea
 
 ### Why is it spelled nternet-Link?
 The missing i is on purpose. The Nspire is a play on "inspire" without its first letter, and community projects follow suit. Say it like "internet link".
+
+### How do I put files or apps on a TI-Nspire for free?
+Use our free upload page in Chrome or Edge. Plug the calculator in over USB, click Connect calculator, then send an app or your own .tns documents. There is nothing to install and no account, and your files never leave your computer. https://ottercadgh.github.io/upload/
 
 ### Is nternet-Link the same as N-Link or TI-Nspire Computer Link?
 No. N-Link and TI's Computer Link are computer programs for moving files to a calculator over USB. nternet-Link is hardware that gives the calculator Wi-Fi.
