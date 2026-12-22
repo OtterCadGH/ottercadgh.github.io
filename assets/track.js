@@ -16,6 +16,7 @@ const UMAMI_ID = "af45edb4-2670-42cd-8935-115d067731cd";
     if (u.includes("discord.gg")) send("Click: Discord");
     else if (u.includes("ko-fi.com")) send("Click: Ko-fi");
     else if (/app_(\w+)\.lua/.test(u)) send("Click: code for " + u.match(/app_(\w+)\.lua/)[1]);
+    else if (u.endsWith("/upload/")) send("Click: Send files");
     else if (u.includes("github.com")) send("Click: GitHub");
   });
   // How far down the home page people get, once per section and visit
