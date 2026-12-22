@@ -1,0 +1,51 @@
+# nternet-Link
+
+> nternet-Link is an open source Wi-Fi and Bluetooth module that plugs into the top of a TI-Nspire CX graphing calculator. It lets apps on the calculator use the internet: AI chat, messaging, online games, live data, memes and more. It is coming soon and not yet on sale. The spelling without the first i is intentional.
+
+- Works with: TI-Nspire CX, CX CAS, CX II, CX II CAS, calculator software 4.5 or newer. No jailbreak (Ndless) needed.
+- Power: from the calculator, no battery. Size: 89.9 x 18.5 x 9.5 mm.
+- Apps (Lua, MIT license): AI Chat, nScroll (memes and photos), Messenger, Arcade, Shell, Orbit, Ticker and Deskpad.
+- AI services: ChatGPT, Claude, Gemini, Groq, OpenRouter or a custom server, with the user's own API key.
+- Not designed or intended for exams. Not affiliated with Texas Instruments.
+- Not the same as N-Link or TI-Nspire Computer Link, which are computer programs for file transfer.
+
+## Pages
+- [Home](https://ottercadgh.github.io/): what nternet-Link is, its apps, colors, specifications and FAQ
+- [Wi-Fi on a TI-Nspire CX](https://ottercadgh.github.io/ti-nspire-wifi/): options compared, how setup works
+- [ChatGPT on a TI-Nspire CX](https://ottercadgh.github.io/ti-nspire-chatgpt/): what you need and which AI services work
+
+## Code
+- [nternet-Link on GitHub](https://github.com/nspired-Hackers/nternet-Link): all apps, simulator and tests
+- [How to write an nternet-Link app](https://github.com/nspired-Hackers/nternet-Link/blob/main/v6/docs/WRITING_APPS.md)
+
+## Community
+- [Discord](https://discord.gg/bBMqzaBu6B)
+
+## Questions
+### Can a TI-Nspire CX connect to the internet?
+Not on its own. The TI-Nspire CX and CX II have no built in internet access, and TI's own wireless adapter links calculators to a teacher's classroom system, not to the web. nternet-Link is a small module that plugs into the top of the calculator and puts it on ordinary Wi-Fi.
+
+### Can you use ChatGPT on a TI-Nspire?
+Yes, with nternet-Link. Its AI Chat app talks to ChatGPT, Claude, Gemini, Groq or OpenRouter from the calculator screen. You use your own key from the AI service you pick, and some of them have a free tier.
+
+### Which calculators does nternet-Link work with?
+It is made for the color TI-Nspire CX family: CX, CX CAS, CX II and CX II CAS. The apps need calculator software 4.5 or newer. It does not fit the TI-84 or the older black and white TI-Nspire.
+
+### Do I need to jailbreak the calculator?
+No. nternet-Link apps are written in Lua, a language the calculator already runs. There is no Ndless and nothing to unlock.
+
+### Does nternet-Link need a battery or charging?
+No. It runs from the calculator's own power.
+
+### Can I use nternet-Link on a test?
+No. nternet-Link is not designed or intended for exams. Take it off and follow your school's and the exam's rules.
+
+### When can I buy nternet-Link, and what does it cost?
+It is coming soon, and the price has not been announced. Join the Discord to hear when the first batch is ready. The apps are free and open source today.
+
+### Why is it spelled nternet-Link?
+The missing i is on purpose. The Nspire is a play on "inspire" without its first letter, and community projects follow suit. Say it like "internet link".
+
+### Is nternet-Link the same as N-Link or TI-Nspire Computer Link?
+No. N-Link and TI's Computer Link are computer programs for moving files to a calculator over USB. nternet-Link is hardware that gives the calculator Wi-Fi.
+
