@@ -142,7 +142,7 @@ section{position:relative}.blk{padding:110px 0}
   <div class="story">
     <div class="opening">
       <h1 id="headline">Your calculator, <span>online.</span></h1>
-      <p>nLink brings Wi-Fi to your TI-Nspire CX.<br>Explore seven apps or build your own in Lua.</p>
+      <p>nLink brings Wi-Fi to your TI-Nspire CX.<br>Explore eight apps or build your own in Lua.</p>
     </div>
     <div class="steps" aria-label="How it fits">
       <p style="--a:13%;--b:34%">Slide the cover onto the back.</p>
@@ -426,8 +426,14 @@ section{position:relative}.blk{padding:110px 0}
 .s-tk svg{width:100%;height:38%;display:block;border-bottom:1px solid #2a2a2a}
 .s-tk .r{display:grid;grid-template-columns:1fr auto auto;gap:4cqw;padding:1.9cqw 3.4cqw;border-bottom:1px solid #1c1c1c}
 .s-tk .up{color:#2FE08A}.s-tk .dn{color:#FF5A5A}.s-tk .ft{margin-top:auto;padding:2cqw 3.4cqw;color:#777}
+.app.feat{grid-column:span 6;display:grid;grid-template-columns:2fr 1fr;gap:22px 32px;align-items:center;margin-bottom:22px}
+.feat .pics{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.feat .pics img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line2);background:#0A0C12}
+.feat h3{font-size:clamp(26px,3vw,36px)}.feat p{font-size:17px;max-width:32em}
 @media (max-width:900px){.app,.app.w{grid-column:span 3}}
-@media (max-width:600px){.app,.app.w{grid-column:span 6}}
+@media (max-width:900px){.app.feat{grid-template-columns:1fr}}
+@media (max-width:480px){.feat .pics{grid-template-columns:1fr}}
+@media (max-width:600px){.app,.app.w,.app.feat{grid-column:span 6}}
 </style>
 <section class="blk" id="apps"><div class="wrap">
   <p class="tag rv"><b>02</b> What Wi-Fi opens up</p>
@@ -436,6 +442,10 @@ section{position:relative}.blk{padding:110px 0}
   <ul class="chips rv"><li>Live data</li><li>Messaging</li><li>Multiplayer</li><li>Remote control</li><li>Cloud files</li><li>Bluetooth control</li><li>Any web API</li></ul>
 
   <div class="apps">
+    <article class="app feat rv">
+      <div class="pics"><img src="assets/apps/nscroll_cat.webp" width="954" height="636" alt="nScroll showing a photo of a cat on the calculator screen" loading="lazy"><img src="assets/apps/nscroll_dog.webp" width="954" height="636" alt="nScroll showing a photo of a corgi on the calculator screen" loading="lazy"></div>
+      <div><span class="st live">New</span><h3>nScroll</h3><p>Fresh memes and photos from the internet, one per screen, for as long as you can keep pressing down. Flip through 15 channels, zoom in on the small print, or switch to text posts.</p><a class="code" href="https://github.com/nspired-Hackers/nternet-Link/blob/main/v6/calculator/app_scroll.lua" target="_blank" rel="noopener">View the code &#8599;</a></div>
+    </article>
     <article class="app rv">
       <div class="scr s-msg" aria-hidden="true"><header><span># study hall</span><span>4 online</span></header><div class="b"><div class="m"><small style="color:#E0457B">maya</small>anyone get 3b?</div><div class="m"><small style="color:#1E9E6A">jt</small>x = 4, check your sign</div><div class="m me">ohh. thanks</div></div><footer>Message # study hall</footer></div>
       <span class="st live" style="margin:16px 0 0">Released</span><h3>Messenger</h3><p>Chat rooms from one calculator to another, anywhere there is Wi-Fi.</p><a class="code" href="https://github.com/nspired-Hackers/nternet-Link/blob/main/v6/calculator/app_messenger.lua" target="_blank" rel="noopener">View the code &#8599;</a>
