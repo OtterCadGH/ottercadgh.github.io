@@ -8,7 +8,7 @@
 <meta name="description" content="nLink is an open source Wi-Fi module for the TI Nspire CX. Chat with AI, message friends, play multiplayer games and build your own apps on the calculator screen.">
 <link rel="icon" href="assets/signal.svg">
 <link rel="preload" as="font" href="assets/fonts/Inter_700Bold.woff" type="font/woff" crossorigin>
-<link rel="preload" as="image" href="assets/film/f000.webp">
+<link rel="preload" as="image" href="assets/frames/f000.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&family=Nunito:wght@600;800&family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
 <style>
@@ -119,7 +119,8 @@ section{position:relative}.blk{padding:110px 0}
  .story:not(.driven) .steps p{animation-name:showNote}
 }
 .story.driven .film img{visibility:hidden}
-.story.driven .film img.selected{visibility:visible}
+.film canvas{display:none;position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(#000 86%,transparent 99%);mask-image:linear-gradient(#000 86%,transparent 99%)}
+.story.driven .film canvas{display:block}
 @media(prefers-reduced-motion:reduce){
  #intro{--travel:clamp(1150px,180svh,1900px)}
  .story:not(.driven) .film{animation-name:none;transform:translate(-50%,calc(var(--screen)*.29));width:min(72svh,112vw);height:min(90svh,140vw)}
@@ -135,7 +136,7 @@ section{position:relative}.blk{padding:110px 0}
 <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Toggle navigation"><i></i><i></i></button>
 </div></header>
 
-<!-- TOP: headline and the assembly film in one scene. 240 prerendered frames, no 3D files. -->
+<!-- TOP: headline and the assembly film in one scene. 168 prerendered frames, no 3D files. -->
 <section id="intro" tabindex="-1" aria-labelledby="headline">
   <div id="stage" aria-hidden="true"></div>
   <div class="story">
@@ -149,246 +150,174 @@ section{position:relative}.blk{padding:110px 0}
       <p style="--a:56%;--b:100%">Plug in and choose your Wi-Fi network.</p>
     </div>
     <div class="film" role="img" aria-label="nLink slides into the top edge of the calculator. Scroll to attach it or scroll back to lift it off.">
-      <img src="assets/film/f000.webp" alt="" width="720" height="900" fetchpriority="high" loading="eager" decoding="async" style="--a:0%;--b:0.4%">
-      <img src="assets/film/f001.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:0.4%;--b:0.8%">
-      <img src="assets/film/f002.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:0.8%;--b:1.2%">
-      <img src="assets/film/f003.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:1.2%;--b:1.6%">
-      <img src="assets/film/f004.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:1.6%;--b:2%">
-      <img src="assets/film/f005.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:2%;--b:2.4%">
-      <img src="assets/film/f006.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:2.4%;--b:2.8%">
-      <img src="assets/film/f007.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:2.8%;--b:3.2%">
-      <img src="assets/film/f008.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:3.2%;--b:3.6%">
-      <img src="assets/film/f009.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:3.6%;--b:4%">
-      <img src="assets/film/f010.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:4%;--b:4.4%">
-      <img src="assets/film/f011.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:4.4%;--b:4.8%">
-      <img src="assets/film/f012.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:4.8%;--b:5.2%">
-      <img src="assets/film/f013.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:5.2%;--b:5.6%">
-      <img src="assets/film/f014.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:5.6%;--b:6%">
-      <img src="assets/film/f015.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:6%;--b:6.4%">
-      <img src="assets/film/f016.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:6.4%;--b:6.8%">
-      <img src="assets/film/f017.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:6.8%;--b:7.2%">
-      <img src="assets/film/f018.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:7.2%;--b:7.6%">
-      <img src="assets/film/f019.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:7.6%;--b:8%">
-      <img src="assets/film/f020.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:8%;--b:8.4%">
-      <img src="assets/film/f021.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:8.4%;--b:8.8%">
-      <img src="assets/film/f022.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:8.8%;--b:9.2%">
-      <img src="assets/film/f023.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:9.2%;--b:9.6%">
-      <img src="assets/film/f024.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:9.6%;--b:10%">
-      <img src="assets/film/f025.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:10%;--b:10.4%">
-      <img src="assets/film/f026.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:10.4%;--b:10.8%">
-      <img src="assets/film/f027.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:10.8%;--b:11.2%">
-      <img src="assets/film/f028.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:11.2%;--b:11.6%">
-      <img src="assets/film/f029.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:11.6%;--b:12%">
-      <img src="assets/film/f030.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:12%;--b:12.4%">
-      <img src="assets/film/f031.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:12.4%;--b:12.8%">
-      <img src="assets/film/f032.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:12.8%;--b:13.2%">
-      <img src="assets/film/f033.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:13.2%;--b:13.6%">
-      <img src="assets/film/f034.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:13.6%;--b:14%">
-      <img src="assets/film/f035.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:14%;--b:14.4%">
-      <img src="assets/film/f036.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:14.4%;--b:14.8%">
-      <img src="assets/film/f037.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:14.8%;--b:15.2%">
-      <img src="assets/film/f038.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:15.2%;--b:15.6%">
-      <img src="assets/film/f039.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:15.6%;--b:16%">
-      <img src="assets/film/f040.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:16%;--b:16.4%">
-      <img src="assets/film/f041.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:16.4%;--b:16.8%">
-      <img src="assets/film/f042.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:16.8%;--b:17.2%">
-      <img src="assets/film/f043.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:17.2%;--b:17.6%">
-      <img src="assets/film/f044.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:17.6%;--b:18%">
-      <img src="assets/film/f045.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:18%;--b:18.4%">
-      <img src="assets/film/f046.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:18.4%;--b:18.8%">
-      <img src="assets/film/f047.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:18.8%;--b:19.2%">
-      <img src="assets/film/f048.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:19.2%;--b:19.6%">
-      <img src="assets/film/f049.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:19.6%;--b:20%">
-      <img src="assets/film/f050.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:20%;--b:20.4%">
-      <img src="assets/film/f051.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:20.4%;--b:20.8%">
-      <img src="assets/film/f052.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:20.8%;--b:21.2%">
-      <img src="assets/film/f053.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:21.2%;--b:21.6%">
-      <img src="assets/film/f054.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:21.6%;--b:22%">
-      <img src="assets/film/f055.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:22%;--b:22.4%">
-      <img src="assets/film/f056.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:22.4%;--b:22.8%">
-      <img src="assets/film/f057.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:22.8%;--b:23.2%">
-      <img src="assets/film/f058.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:23.2%;--b:23.6%">
-      <img src="assets/film/f059.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:23.6%;--b:24%">
-      <img src="assets/film/f060.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:24%;--b:24.4%">
-      <img src="assets/film/f061.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:24.4%;--b:24.8%">
-      <img src="assets/film/f062.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:24.8%;--b:25.2%">
-      <img src="assets/film/f063.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:25.2%;--b:25.6%">
-      <img src="assets/film/f064.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:25.6%;--b:26%">
-      <img src="assets/film/f065.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:26%;--b:26.4%">
-      <img src="assets/film/f066.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:26.4%;--b:26.8%">
-      <img src="assets/film/f067.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:26.8%;--b:27.2%">
-      <img src="assets/film/f068.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:27.2%;--b:27.6%">
-      <img src="assets/film/f069.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:27.6%;--b:28%">
-      <img src="assets/film/f070.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:28%;--b:28.4%">
-      <img src="assets/film/f071.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:28.4%;--b:28.8%">
-      <img src="assets/film/f072.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:28.8%;--b:29.2%">
-      <img src="assets/film/f073.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:29.2%;--b:29.6%">
-      <img src="assets/film/f074.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:29.6%;--b:30%">
-      <img src="assets/film/f075.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:30%;--b:30.4%">
-      <img src="assets/film/f076.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:30.4%;--b:30.8%">
-      <img src="assets/film/f077.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:30.8%;--b:31.2%">
-      <img src="assets/film/f078.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:31.2%;--b:31.6%">
-      <img src="assets/film/f079.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:31.6%;--b:32%">
-      <img src="assets/film/f080.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:32%;--b:32.4%">
-      <img src="assets/film/f081.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:32.4%;--b:32.8%">
-      <img src="assets/film/f082.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:32.8%;--b:33.2%">
-      <img src="assets/film/f083.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:33.2%;--b:33.6%">
-      <img src="assets/film/f084.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:33.6%;--b:34%">
-      <img src="assets/film/f085.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:34%;--b:34.4%">
-      <img src="assets/film/f086.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:34.4%;--b:34.8%">
-      <img src="assets/film/f087.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:34.8%;--b:35.2%">
-      <img src="assets/film/f088.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:35.2%;--b:35.6%">
-      <img src="assets/film/f089.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:35.6%;--b:36%">
-      <img src="assets/film/f090.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:36%;--b:36.4%">
-      <img src="assets/film/f091.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:36.4%;--b:36.8%">
-      <img src="assets/film/f092.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:36.8%;--b:37.2%">
-      <img src="assets/film/f093.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:37.2%;--b:37.6%">
-      <img src="assets/film/f094.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:37.6%;--b:38%">
-      <img src="assets/film/f095.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:38%;--b:38.4%">
-      <img src="assets/film/f096.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:38.4%;--b:38.8%">
-      <img src="assets/film/f097.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:38.8%;--b:39.2%">
-      <img src="assets/film/f098.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:39.2%;--b:39.6%">
-      <img src="assets/film/f099.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:39.6%;--b:40%">
-      <img src="assets/film/f100.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:40%;--b:40.4%">
-      <img src="assets/film/f101.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:40.4%;--b:40.8%">
-      <img src="assets/film/f102.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:40.8%;--b:41.2%">
-      <img src="assets/film/f103.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:41.2%;--b:41.6%">
-      <img src="assets/film/f104.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:41.6%;--b:42%">
-      <img src="assets/film/f105.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:42%;--b:42.4%">
-      <img src="assets/film/f106.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:42.4%;--b:42.8%">
-      <img src="assets/film/f107.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:42.8%;--b:43.2%">
-      <img src="assets/film/f108.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:43.2%;--b:43.6%">
-      <img src="assets/film/f109.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:43.6%;--b:44%">
-      <img src="assets/film/f110.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:44%;--b:44.4%">
-      <img src="assets/film/f111.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:44.4%;--b:44.8%">
-      <img src="assets/film/f112.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:44.8%;--b:45.2%">
-      <img src="assets/film/f113.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:45.2%;--b:45.6%">
-      <img src="assets/film/f114.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:45.6%;--b:46%">
-      <img src="assets/film/f115.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:46%;--b:46.4%">
-      <img src="assets/film/f116.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:46.4%;--b:46.8%">
-      <img src="assets/film/f117.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:46.8%;--b:47.2%">
-      <img src="assets/film/f118.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:47.2%;--b:47.6%">
-      <img src="assets/film/f119.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:47.6%;--b:48%">
-      <img src="assets/film/f120.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:48%;--b:48.4%">
-      <img src="assets/film/f121.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:48.4%;--b:48.8%">
-      <img src="assets/film/f122.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:48.8%;--b:49.2%">
-      <img src="assets/film/f123.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:49.2%;--b:49.6%">
-      <img src="assets/film/f124.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:49.6%;--b:50%">
-      <img src="assets/film/f125.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:50%;--b:50.4%">
-      <img src="assets/film/f126.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:50.4%;--b:50.8%">
-      <img src="assets/film/f127.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:50.8%;--b:51.2%">
-      <img src="assets/film/f128.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:51.2%;--b:51.6%">
-      <img src="assets/film/f129.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:51.6%;--b:52%">
-      <img src="assets/film/f130.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:52%;--b:52.4%">
-      <img src="assets/film/f131.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:52.4%;--b:52.8%">
-      <img src="assets/film/f132.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:52.8%;--b:53.2%">
-      <img src="assets/film/f133.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:53.2%;--b:53.6%">
-      <img src="assets/film/f134.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:53.6%;--b:54%">
-      <img src="assets/film/f135.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:54%;--b:54.4%">
-      <img src="assets/film/f136.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:54.4%;--b:54.8%">
-      <img src="assets/film/f137.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:54.8%;--b:55.2%">
-      <img src="assets/film/f138.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:55.2%;--b:55.6%">
-      <img src="assets/film/f139.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:55.6%;--b:56%">
-      <img src="assets/film/f140.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:56%;--b:56.4%">
-      <img src="assets/film/f141.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:56.4%;--b:56.8%">
-      <img src="assets/film/f142.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:56.8%;--b:57.2%">
-      <img src="assets/film/f143.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:57.2%;--b:57.6%">
-      <img src="assets/film/f144.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:57.6%;--b:58%">
-      <img src="assets/film/f145.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:58%;--b:58.4%">
-      <img src="assets/film/f146.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:58.4%;--b:58.8%">
-      <img src="assets/film/f147.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:58.8%;--b:59.2%">
-      <img src="assets/film/f148.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:59.2%;--b:59.6%">
-      <img src="assets/film/f149.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:59.6%;--b:60%">
-      <img src="assets/film/f150.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:60%;--b:60.4%">
-      <img src="assets/film/f151.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:60.4%;--b:60.8%">
-      <img src="assets/film/f152.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:60.8%;--b:61.2%">
-      <img src="assets/film/f153.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:61.2%;--b:61.6%">
-      <img src="assets/film/f154.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:61.6%;--b:62%">
-      <img src="assets/film/f155.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:62%;--b:62.4%">
-      <img src="assets/film/f156.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:62.4%;--b:62.8%">
-      <img src="assets/film/f157.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:62.8%;--b:63.2%">
-      <img src="assets/film/f158.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:63.2%;--b:63.6%">
-      <img src="assets/film/f159.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:63.6%;--b:64%">
-      <img src="assets/film/f160.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:64%;--b:64.4%">
-      <img src="assets/film/f161.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:64.4%;--b:64.8%">
-      <img src="assets/film/f162.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:64.8%;--b:65.2%">
-      <img src="assets/film/f163.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:65.2%;--b:65.6%">
-      <img src="assets/film/f164.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:65.6%;--b:66%">
-      <img src="assets/film/f165.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:66%;--b:66.4%">
-      <img src="assets/film/f166.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:66.4%;--b:66.8%">
-      <img src="assets/film/f167.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:66.8%;--b:67.2%">
-      <img src="assets/film/f168.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:67.2%;--b:67.6%">
-      <img src="assets/film/f169.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:67.6%;--b:68%">
-      <img src="assets/film/f170.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:68%;--b:68.4%">
-      <img src="assets/film/f171.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:68.4%;--b:68.8%">
-      <img src="assets/film/f172.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:68.8%;--b:69.2%">
-      <img src="assets/film/f173.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:69.2%;--b:69.6%">
-      <img src="assets/film/f174.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:69.6%;--b:70%">
-      <img src="assets/film/f175.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:70%;--b:70.4%">
-      <img src="assets/film/f176.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:70.4%;--b:70.8%">
-      <img src="assets/film/f177.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:70.8%;--b:71.2%">
-      <img src="assets/film/f178.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:71.2%;--b:71.6%">
-      <img src="assets/film/f179.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:71.6%;--b:72%">
-      <img src="assets/film/f180.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:72%;--b:72.4%">
-      <img src="assets/film/f181.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:72.4%;--b:72.8%">
-      <img src="assets/film/f182.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:72.8%;--b:73.2%">
-      <img src="assets/film/f183.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:73.2%;--b:73.6%">
-      <img src="assets/film/f184.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:73.6%;--b:74%">
-      <img src="assets/film/f185.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:74%;--b:74.4%">
-      <img src="assets/film/f186.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:74.4%;--b:74.8%">
-      <img src="assets/film/f187.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:74.8%;--b:75.2%">
-      <img src="assets/film/f188.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:75.2%;--b:75.6%">
-      <img src="assets/film/f189.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:75.6%;--b:76%">
-      <img src="assets/film/f190.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:76%;--b:76.4%">
-      <img src="assets/film/f191.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:76.4%;--b:76.8%">
-      <img src="assets/film/f192.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:76.8%;--b:77.2%">
-      <img src="assets/film/f193.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:77.2%;--b:77.6%">
-      <img src="assets/film/f194.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:77.6%;--b:78%">
-      <img src="assets/film/f195.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:78%;--b:78.4%">
-      <img src="assets/film/f196.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:78.4%;--b:78.8%">
-      <img src="assets/film/f197.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:78.8%;--b:79.2%">
-      <img src="assets/film/f198.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:79.2%;--b:79.6%">
-      <img src="assets/film/f199.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:79.6%;--b:80%">
-      <img src="assets/film/f200.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:80%;--b:80.4%">
-      <img src="assets/film/f201.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:80.4%;--b:80.8%">
-      <img src="assets/film/f202.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:80.8%;--b:81.2%">
-      <img src="assets/film/f203.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:81.2%;--b:81.6%">
-      <img src="assets/film/f204.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:81.6%;--b:82%">
-      <img src="assets/film/f205.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:82%;--b:82.4%">
-      <img src="assets/film/f206.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:82.4%;--b:82.8%">
-      <img src="assets/film/f207.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:82.8%;--b:83.2%">
-      <img src="assets/film/f208.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:83.2%;--b:83.6%">
-      <img src="assets/film/f209.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:83.6%;--b:84%">
-      <img src="assets/film/f210.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:84%;--b:84.4%">
-      <img src="assets/film/f211.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:84.4%;--b:84.8%">
-      <img src="assets/film/f212.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:84.8%;--b:85.2%">
-      <img src="assets/film/f213.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:85.2%;--b:85.6%">
-      <img src="assets/film/f214.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:85.6%;--b:86%">
-      <img src="assets/film/f215.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:86%;--b:86.4%">
-      <img src="assets/film/f216.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:86.4%;--b:86.8%">
-      <img src="assets/film/f217.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:86.8%;--b:87.2%">
-      <img src="assets/film/f218.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:87.2%;--b:87.6%">
-      <img src="assets/film/f219.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:87.6%;--b:88%">
-      <img src="assets/film/f220.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:88%;--b:88.4%">
-      <img src="assets/film/f221.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:88.4%;--b:88.8%">
-      <img src="assets/film/f222.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:88.8%;--b:89.2%">
-      <img src="assets/film/f223.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:89.2%;--b:89.6%">
-      <img src="assets/film/f224.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:89.6%;--b:90%">
-      <img src="assets/film/f225.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:90%;--b:90.4%">
-      <img src="assets/film/f226.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:90.4%;--b:90.8%">
-      <img src="assets/film/f227.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:90.8%;--b:91.2%">
-      <img src="assets/film/f228.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:91.2%;--b:91.6%">
-      <img src="assets/film/f229.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:91.6%;--b:92%">
-      <img src="assets/film/f230.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:92%;--b:92.4%">
-      <img src="assets/film/f231.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:92.4%;--b:92.8%">
-      <img src="assets/film/f232.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" decoding="async" style="--a:92.8%;--b:93.2%">
-      <img src="assets/film/f233.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:93.2%;--b:93.6%">
-      <img src="assets/film/f234.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:93.6%;--b:94%">
-      <img src="assets/film/f235.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:94%;--b:94.4%">
-      <img src="assets/film/f236.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:94.4%;--b:94.8%">
-      <img src="assets/film/f237.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:94.8%;--b:95.2%">
-      <img src="assets/film/f238.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:95.2%;--b:95.6%">
-      <img src="assets/film/f239.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" decoding="async" style="--a:95.6%;--b:100%">
+      <img src="assets/frames/f000.webp" alt="" width="720" height="900" fetchpriority="high" loading="eager" style="--a:0%;--b:0.571%">
+      <img src="assets/frames/f001.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:0.571%;--b:1.143%">
+      <img src="assets/frames/f002.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:1.143%;--b:1.714%">
+      <img src="assets/frames/f003.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:1.714%;--b:2.286%">
+      <img src="assets/frames/f004.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:2.286%;--b:2.857%">
+      <img src="assets/frames/f005.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:2.857%;--b:3.429%">
+      <img src="assets/frames/f006.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:3.429%;--b:4%">
+      <img src="assets/frames/f007.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:4%;--b:4.571%">
+      <img src="assets/frames/f008.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:4.571%;--b:5.143%">
+      <img src="assets/frames/f009.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:5.143%;--b:5.714%">
+      <img src="assets/frames/f010.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:5.714%;--b:6.286%">
+      <img src="assets/frames/f011.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:6.286%;--b:6.857%">
+      <img src="assets/frames/f012.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:6.857%;--b:7.429%">
+      <img src="assets/frames/f013.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:7.429%;--b:8%">
+      <img src="assets/frames/f014.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:8%;--b:8.571%">
+      <img src="assets/frames/f015.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:8.571%;--b:9.143%">
+      <img src="assets/frames/f016.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:9.143%;--b:9.714%">
+      <img src="assets/frames/f017.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:9.714%;--b:10.286%">
+      <img src="assets/frames/f018.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:10.286%;--b:10.857%">
+      <img src="assets/frames/f019.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:10.857%;--b:11.429%">
+      <img src="assets/frames/f020.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:11.429%;--b:12%">
+      <img src="assets/frames/f021.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:12%;--b:12.571%">
+      <img src="assets/frames/f022.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:12.571%;--b:13.143%">
+      <img src="assets/frames/f023.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:13.143%;--b:13.714%">
+      <img src="assets/frames/f024.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:13.714%;--b:14.286%">
+      <img src="assets/frames/f025.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:14.286%;--b:14.857%">
+      <img src="assets/frames/f026.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:14.857%;--b:15.429%">
+      <img src="assets/frames/f027.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:15.429%;--b:16%">
+      <img src="assets/frames/f028.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:16%;--b:16.571%">
+      <img src="assets/frames/f029.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:16.571%;--b:17.143%">
+      <img src="assets/frames/f030.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:17.143%;--b:17.714%">
+      <img src="assets/frames/f031.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:17.714%;--b:18.286%">
+      <img src="assets/frames/f032.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:18.286%;--b:18.857%">
+      <img src="assets/frames/f033.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:18.857%;--b:19.429%">
+      <img src="assets/frames/f034.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:19.429%;--b:20%">
+      <img src="assets/frames/f035.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:20%;--b:20.571%">
+      <img src="assets/frames/f036.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:20.571%;--b:21.143%">
+      <img src="assets/frames/f037.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:21.143%;--b:21.714%">
+      <img src="assets/frames/f038.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:21.714%;--b:22.286%">
+      <img src="assets/frames/f039.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:22.286%;--b:22.857%">
+      <img src="assets/frames/f040.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:22.857%;--b:23.429%">
+      <img src="assets/frames/f041.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:23.429%;--b:24%">
+      <img src="assets/frames/f042.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:24%;--b:24.571%">
+      <img src="assets/frames/f043.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:24.571%;--b:25.143%">
+      <img src="assets/frames/f044.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:25.143%;--b:25.714%">
+      <img src="assets/frames/f045.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:25.714%;--b:26.286%">
+      <img src="assets/frames/f046.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:26.286%;--b:26.857%">
+      <img src="assets/frames/f047.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:26.857%;--b:27.429%">
+      <img src="assets/frames/f048.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:27.429%;--b:28%">
+      <img src="assets/frames/f049.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:28%;--b:28.571%">
+      <img src="assets/frames/f050.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:28.571%;--b:29.143%">
+      <img src="assets/frames/f051.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:29.143%;--b:29.714%">
+      <img src="assets/frames/f052.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:29.714%;--b:30.286%">
+      <img src="assets/frames/f053.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:30.286%;--b:30.857%">
+      <img src="assets/frames/f054.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:30.857%;--b:31.429%">
+      <img src="assets/frames/f055.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:31.429%;--b:32%">
+      <img src="assets/frames/f056.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:32%;--b:32.571%">
+      <img src="assets/frames/f057.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:32.571%;--b:33.143%">
+      <img src="assets/frames/f058.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:33.143%;--b:33.714%">
+      <img src="assets/frames/f059.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:33.714%;--b:34.286%">
+      <img src="assets/frames/f060.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:34.286%;--b:34.857%">
+      <img src="assets/frames/f061.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:34.857%;--b:35.429%">
+      <img src="assets/frames/f062.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:35.429%;--b:36%">
+      <img src="assets/frames/f063.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:36%;--b:36.571%">
+      <img src="assets/frames/f064.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:36.571%;--b:37.143%">
+      <img src="assets/frames/f065.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:37.143%;--b:37.714%">
+      <img src="assets/frames/f066.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:37.714%;--b:38.286%">
+      <img src="assets/frames/f067.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:38.286%;--b:38.857%">
+      <img src="assets/frames/f068.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:38.857%;--b:39.429%">
+      <img src="assets/frames/f069.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:39.429%;--b:40%">
+      <img src="assets/frames/f070.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:40%;--b:40.571%">
+      <img src="assets/frames/f071.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:40.571%;--b:41.143%">
+      <img src="assets/frames/f072.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:41.143%;--b:41.714%">
+      <img src="assets/frames/f073.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:41.714%;--b:42.286%">
+      <img src="assets/frames/f074.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:42.286%;--b:42.857%">
+      <img src="assets/frames/f075.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:42.857%;--b:43.429%">
+      <img src="assets/frames/f076.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:43.429%;--b:44%">
+      <img src="assets/frames/f077.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:44%;--b:44.571%">
+      <img src="assets/frames/f078.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:44.571%;--b:45.143%">
+      <img src="assets/frames/f079.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:45.143%;--b:45.714%">
+      <img src="assets/frames/f080.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:45.714%;--b:46.286%">
+      <img src="assets/frames/f081.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:46.286%;--b:46.857%">
+      <img src="assets/frames/f082.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:46.857%;--b:47.429%">
+      <img src="assets/frames/f083.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:47.429%;--b:48%">
+      <img src="assets/frames/f084.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:48%;--b:48.571%">
+      <img src="assets/frames/f085.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:48.571%;--b:49.143%">
+      <img src="assets/frames/f086.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:49.143%;--b:49.714%">
+      <img src="assets/frames/f087.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:49.714%;--b:50.286%">
+      <img src="assets/frames/f088.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:50.286%;--b:50.857%">
+      <img src="assets/frames/f089.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:50.857%;--b:51.429%">
+      <img src="assets/frames/f090.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:51.429%;--b:52%">
+      <img src="assets/frames/f091.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:52%;--b:52.571%">
+      <img src="assets/frames/f092.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:52.571%;--b:53.143%">
+      <img src="assets/frames/f093.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:53.143%;--b:53.714%">
+      <img src="assets/frames/f094.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:53.714%;--b:54.286%">
+      <img src="assets/frames/f095.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:54.286%;--b:54.857%">
+      <img src="assets/frames/f096.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:54.857%;--b:55.429%">
+      <img src="assets/frames/f097.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:55.429%;--b:56%">
+      <img src="assets/frames/f098.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:56%;--b:56.571%">
+      <img src="assets/frames/f099.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:56.571%;--b:57.143%">
+      <img src="assets/frames/f100.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:57.143%;--b:57.714%">
+      <img src="assets/frames/f101.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:57.714%;--b:58.286%">
+      <img src="assets/frames/f102.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:58.286%;--b:58.857%">
+      <img src="assets/frames/f103.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:58.857%;--b:59.429%">
+      <img src="assets/frames/f104.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:59.429%;--b:60%">
+      <img src="assets/frames/f105.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:60%;--b:60.571%">
+      <img src="assets/frames/f106.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:60.571%;--b:61.143%">
+      <img src="assets/frames/f107.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:61.143%;--b:61.714%">
+      <img src="assets/frames/f108.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:61.714%;--b:62.286%">
+      <img src="assets/frames/f109.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:62.286%;--b:62.857%">
+      <img src="assets/frames/f110.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:62.857%;--b:63.429%">
+      <img src="assets/frames/f111.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:63.429%;--b:64%">
+      <img src="assets/frames/f112.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:64%;--b:64.571%">
+      <img src="assets/frames/f113.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:64.571%;--b:65.143%">
+      <img src="assets/frames/f114.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:65.143%;--b:65.714%">
+      <img src="assets/frames/f115.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:65.714%;--b:66.286%">
+      <img src="assets/frames/f116.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:66.286%;--b:66.857%">
+      <img src="assets/frames/f117.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:66.857%;--b:67.429%">
+      <img src="assets/frames/f118.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:67.429%;--b:68%">
+      <img src="assets/frames/f119.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:68%;--b:68.571%">
+      <img src="assets/frames/f120.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:68.571%;--b:69.143%">
+      <img src="assets/frames/f121.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:69.143%;--b:69.714%">
+      <img src="assets/frames/f122.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:69.714%;--b:70.286%">
+      <img src="assets/frames/f123.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:70.286%;--b:70.857%">
+      <img src="assets/frames/f124.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:70.857%;--b:71.429%">
+      <img src="assets/frames/f125.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:71.429%;--b:72%">
+      <img src="assets/frames/f126.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:72%;--b:72.571%">
+      <img src="assets/frames/f127.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:72.571%;--b:73.143%">
+      <img src="assets/frames/f128.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:73.143%;--b:73.714%">
+      <img src="assets/frames/f129.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:73.714%;--b:74.286%">
+      <img src="assets/frames/f130.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:74.286%;--b:74.857%">
+      <img src="assets/frames/f131.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:74.857%;--b:75.429%">
+      <img src="assets/frames/f132.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:75.429%;--b:76%">
+      <img src="assets/frames/f133.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:76%;--b:76.571%">
+      <img src="assets/frames/f134.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:76.571%;--b:77.143%">
+      <img src="assets/frames/f135.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:77.143%;--b:77.714%">
+      <img src="assets/frames/f136.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:77.714%;--b:78.286%">
+      <img src="assets/frames/f137.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:78.286%;--b:78.857%">
+      <img src="assets/frames/f138.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:78.857%;--b:79.429%">
+      <img src="assets/frames/f139.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:79.429%;--b:80%">
+      <img src="assets/frames/f140.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:80%;--b:80.571%">
+      <img src="assets/frames/f141.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:80.571%;--b:81.143%">
+      <img src="assets/frames/f142.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:81.143%;--b:81.714%">
+      <img src="assets/frames/f143.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:81.714%;--b:82.286%">
+      <img src="assets/frames/f144.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:82.286%;--b:82.857%">
+      <img src="assets/frames/f145.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:82.857%;--b:83.429%">
+      <img src="assets/frames/f146.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:83.429%;--b:84%">
+      <img src="assets/frames/f147.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:84%;--b:84.571%">
+      <img src="assets/frames/f148.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:84.571%;--b:85.143%">
+      <img src="assets/frames/f149.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:85.143%;--b:85.714%">
+      <img src="assets/frames/f150.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:85.714%;--b:86.286%">
+      <img src="assets/frames/f151.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:86.286%;--b:86.857%">
+      <img src="assets/frames/f152.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:86.857%;--b:87.429%">
+      <img src="assets/frames/f153.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:87.429%;--b:88%">
+      <img src="assets/frames/f154.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:88%;--b:88.571%">
+      <img src="assets/frames/f155.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:88.571%;--b:89.143%">
+      <img src="assets/frames/f156.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:89.143%;--b:89.714%">
+      <img src="assets/frames/f157.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:89.714%;--b:90.286%">
+      <img src="assets/frames/f158.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:90.286%;--b:90.857%">
+      <img src="assets/frames/f159.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:90.857%;--b:91.429%">
+      <img src="assets/frames/f160.webp" alt="" width="720" height="900" fetchpriority="auto" loading="eager" style="--a:91.429%;--b:92%">
+      <img src="assets/frames/f161.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:92%;--b:92.571%">
+      <img src="assets/frames/f162.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:92.571%;--b:93.143%">
+      <img src="assets/frames/f163.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:93.143%;--b:93.714%">
+      <img src="assets/frames/f164.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:93.714%;--b:94.286%">
+      <img src="assets/frames/f165.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:94.286%;--b:94.857%">
+      <img src="assets/frames/f166.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:94.857%;--b:95.429%">
+      <img src="assets/frames/f167.webp" alt="" width="720" height="900" fetchpriority="low" loading="eager" style="--a:95.429%;--b:100%">
     </div>
   </div>
 </section>
@@ -636,6 +565,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
  const scene=intro.querySelector('.story'),film=scene.querySelector('.film');
  const title=scene.querySelector('.opening'),notes=[...scene.querySelectorAll('.steps p')];
  const frames=[...film.querySelectorAll('img')];
+ const canvas=document.createElement('canvas'),pen=canvas.getContext('2d');canvas.width=720;canvas.height=900;film.append(canvas);
  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
  let raf=0,visible=-1,metrics;
  const clamp=x=>Math.max(0,Math.min(x,1));
@@ -652,7 +582,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   raf=0;
   const {h,w,nav,travel,start,end}=metrics;
   const p=clamp((nav-intro.getBoundingClientRect().top)/travel);
-  const target=Math.min(frames.length-1,Math.floor(p*250));
+  const target=Math.min(frames.length-1,Math.floor(p*175));
   let index=target;
   const ready=i=>frames[i]&&frames[i].complete&&frames[i].naturalWidth;
   if(!ready(index)){
@@ -663,8 +593,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   }
   if(!ready(index))return;
   if(visible!==index){
-   if(visible>=0)frames[visible].classList.remove('selected');
-   frames[index].classList.add('selected');visible=index;
+   // One canvas shows every frame. It keeps the last picture until the next is drawn, so nothing blinks.
+   pen.clearRect(0,0,720,900);pen.drawImage(frames[index],0,0,720,900);
+   const ahead=index>=visible?1:-1;visible=index;
+   for(let d=1;d<=4;d++){const n=index+ahead*d;if(ready(n)&&frames[n].decode)frames[n].decode().catch(()=>{})}
   }
   const still=reduce.matches;
   const shift=still?0:smooth(p/.21);
@@ -674,11 +606,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
    const a=[.135,.34,.59][i],b=[.34,.59,1.1][i];
    el.style.opacity=still?0:smooth((p-a)/.04)*smooth((b-p)/.04);
   });
-  // Measured top of the product in the original 900px frames, sampled every 10 frames.
-  const edge=[64,62,60,61,66,74,82,88,95,107,125,149,179,215,244,264,282,300,302,302,302,302,303,304,304];
-  const j=Math.min(Math.floor(index/10),edge.length-2);
-  const blank=(edge[j]+(edge[j+1]-edge[j])*(index-j*10)/10)/900;
-  const y=start+(end-start)*shift+(still?0:h*.12*smooth((index-78)/63));
+  // Measured top of the product in the original 900px frames, sampled every 7 frames.
+  const edge=[64,62,60,61,66,74,83,88,95,107,125,150,180,216,245,264,283,301,302,302,302,302,303,304,304];
+  const j=Math.min(Math.floor(index/7),edge.length-2);
+  const blank=(edge[j]+(edge[j+1]-edge[j])*(index-j*7)/7)/900;
+  const y=start+(end-start)*shift+(still?0:h*.12*smooth((index-54)/44));
   const zoom=smooth((p-.25)/.42);
   const first=Math.min(h*1.18,w*1.8);
   const last=Math.min(w*(1.78-.46*zoom),(h-end)*(1.02+.11*zoom)/(1-blank));
