@@ -1,0 +1,82 @@
+[
+ {
+  "title": "AI Chat",
+  "file": "AI_Chat.tns",
+  "size": 51492,
+  "sha256": "cdee77a17426362d711da8ad03688f04e61aca8a20b0f853db7e5d15f995ddec",
+  "blurb": "Ask questions and read worked steps.",
+  "solo": false,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH"
+ },
+ {
+  "title": "nScroll",
+  "file": "nScroll.tns",
+  "size": 28338,
+  "sha256": "88aad9c02c8289493b535cd0894f33e63df2b732871d6ac8fb251ec00ad0479e",
+  "blurb": "Live memes, photos and text posts.",
+  "solo": false,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH"
+ },
+ {
+  "title": "Arcade",
+  "file": "Arcade.tns",
+  "size": 23174,
+  "sha256": "df0e2ee695ea1d13f28c81403a463ed6d8c9a01826ecbe06ba1250b4e5f56457",
+  "blurb": "Pong, Tic Tac Toe, Connect 4 and Battleship. Play the calculator, or a friend over Wi-Fi.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH"
+ },
+ {
+  "title": "Messenger",
+  "file": "Messenger.tns",
+  "size": 20325,
+  "sha256": "271e32f1210382292ebd6f74fab59d486d5c06e005d425806d639efbf114cde6",
+  "blurb": "Chat rooms between calculators.",
+  "solo": false,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH"
+ },
+ {
+  "title": "Ticker",
+  "file": "Ticker.tns",
+  "size": 19871,
+  "sha256": "a28b7d0e1fe77b34635fd7e6ef2789d0ceaead14a2e50172b4c6578e64ff124e",
+  "blurb": "Live market prices and charts.",
+  "solo": false,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH"
+ },
+ {
+  "title": "Orbit",
+  "file": "Orbit.tns",
+  "size": 21014,
+  "sha256": "0f64515585c93b83bce3cd91f63068b039ddac3e0457bbe9953afe3ee437e4a1",
+  "blurb": "Follow the space station on a map.",
+  "solo": false,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH"
+ },
+ {
+  "title": "Shell",
+  "file": "Shell.tns",
+  "size": 19780,
+  "sha256": "825c2de87db9a6e10e15659e89e782c9822b1194d7c0783177aaf0c30f7c4ec4",
+  "blurb": "A terminal for your own remote computers.",
+  "solo": false,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH"
+ },
+ {
+  "title": "Deskpad",
+  "file": "Deskpad.tns",
+  "size": 19461,
+  "sha256": "3e596bee08901b33fcfe10f2e262d724846dfda115a1ae871a126863f5fb8ffa",
+  "blurb": "Bluetooth mouse and keyboard.",
+  "solo": false,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH"
+ }
+]
