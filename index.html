@@ -526,8 +526,7 @@ section{position:relative}.blk{padding:110px 0}
 #colors{border-top:1px solid var(--line);scroll-margin-top:40px}
 .match{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
 .tone{background:radial-gradient(ellipse 90% 60% at 50% 36%,#34383d,#1b1e21 62%,var(--panel));border:1px solid var(--line);padding:26px 0 24px;display:flex;flex-direction:column}
-.tone.two{grid-column:span 2}
-.tone .pics{display:grid;grid-template-columns:1fr}.tone.two .pics{grid-template-columns:1fr 1fr;gap:16px}
+.tone .pics{display:grid;grid-template-columns:1fr}
 .tone figure{margin:0;text-align:center}
 .tone img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 72%,transparent 99%);mask-image:linear-gradient(#000 72%,transparent 99%)}
 .tone figcaption{font:500 12px/1.4 var(--mono);letter-spacing:.04em;color:#b4bcbf;margin-top:4px}
@@ -538,12 +537,10 @@ section{position:relative}.blk{padding:110px 0}
 <section class="blk" id="colors"><div class="wrap">
   <p class="tag rv"><b>04</b> Colors</p>
   <h2 class="rv">Matched to your calculator.</h2>
-  <p class="sub rv">Two housings carry the colors of the CX II and CX II CAS. All Black goes with the CX and CX CAS.</p>
+  <p class="sub rv">Four versions, one for each calculator. The front, sides and back all pick up its colors.</p>
   <div class="match rv">
-    <div class="tone two"><div class="pics">
-      <figure><img src="assets/colors/cx.webp" width="800" height="860" loading="lazy" decoding="async" alt="All Black nternet-Link on a TI-Nspire CX"><figcaption>TI-Nspire CX</figcaption></figure>
-      <figure><img src="assets/colors/cxcas.webp" width="800" height="860" loading="lazy" decoding="async" alt="All Black nternet-Link on a TI-Nspire CX CAS"><figcaption>TI-Nspire CX CAS</figcaption></figure>
-    </div><div class="name"><h3>All Black</h3><p><span class="sw" aria-hidden="true"><i style="background:#2D2F2E"></i><i style="background:#A6A9AA"></i></span>Charcoal, for the CX and CX CAS</p></div></div>
+    <div class="tone"><div class="pics"><figure><img src="assets/colors/cx.webp" width="800" height="860" loading="lazy" decoding="async" alt="White and black nternet-Link on a TI-Nspire CX"><figcaption>TI-Nspire CX</figcaption></figure></div><div class="name"><h3>CX</h3><p><span class="sw" aria-hidden="true"><i style="background:#F3F4F3"></i><i style="background:#2D2F2E"></i></span>White, charcoal</p></div></div>
+    <div class="tone"><div class="pics"><figure><img src="assets/colors/cxcas.webp" width="800" height="860" loading="lazy" decoding="async" alt="Dark gray and black nternet-Link on a TI-Nspire CX CAS"><figcaption>TI-Nspire CX CAS</figcaption></figure></div><div class="name"><h3>CX CAS</h3><p><span class="sw" aria-hidden="true"><i style="background:#545454"></i><i style="background:#2D2F2E"></i></span>Dark gray, charcoal</p></div></div>
     <div class="tone"><div class="pics"><figure><img src="assets/colors/cx2.webp" width="800" height="860" loading="lazy" decoding="async" alt="White, black and blue nternet-Link on a TI-Nspire CX II"><figcaption>TI-Nspire CX II</figcaption></figure></div><div class="name"><h3>CX II</h3><p><span class="sw" aria-hidden="true"><i style="background:#F3F4F3"></i><i style="background:#2D2F2E"></i><i style="background:#096CB7"></i></span>White, charcoal, blue</p></div></div>
     <div class="tone"><div class="pics"><figure><img src="assets/colors/cx2cas.webp" width="800" height="860" loading="lazy" decoding="async" alt="Black and blue nternet-Link on a TI-Nspire CX II CAS"><figcaption>TI-Nspire CX II CAS</figcaption></figure></div><div class="name"><h3>CX II CAS</h3><p><span class="sw" aria-hidden="true"><i style="background:#2D2F2E"></i><i style="background:#096CB7"></i></span>Charcoal, blue</p></div></div>
   </div>
@@ -574,7 +571,7 @@ section{position:relative}.blk{padding:110px 0}
     </dl>
     <dl>
       <h3>In the box</h3>
-      <div class="r"><dt>Housing</dt><dd>3D printed to order, <a href="#colors">three colors</a></dd></div>
+      <div class="r"><dt>Housing</dt><dd>3D printed to order, <a href="#colors">four color versions</a></dd></div>
       <div class="r"><dt>Included</dt><dd>nternet-Link, ready for AI Chat</dd></div>
       <div class="r"><dt>You bring</dt><dd>A TI-Nspire CX or CX II and Wi-Fi</dd></div>
     </dl>
@@ -751,7 +748,7 @@ const FINAL_SHOT  = "";  // optional image for the last section, e.g. "assets/fi
 // =================================================
 const on=(sel,url)=>document.querySelectorAll(sel).forEach(a=>{if(url){a.href=url;a.rel="noopener";a.hidden=false}});
 on("[data-github]",GITHUB_URL);on("[data-discord]",DISCORD_URL);on("[data-kofi]",KOFI_URL);
-if(BUY_URL){on("[data-buy]",BUY_URL);document.querySelectorAll("[data-buy]").forEach(a=>a.textContent="Buy now");document.getElementById("buyNote").textContent="Made to order in three colors to match your calculator.";}
+if(BUY_URL){on("[data-buy]",BUY_URL);document.querySelectorAll("[data-buy]").forEach(a=>a.textContent="Buy now");document.getElementById("buyNote").textContent="Made to order in four color versions to match your calculator.";}
 if(FINAL_SHOT){const s=document.getElementById("finalShot");s.style.display="";s.style.border="0";s.innerHTML=`<img src="${FINAL_SHOT}" alt="nternet-Link plugged into a calculator" style="width:100%;height:100%;object-fit:contain">`;}
 
 // ---- restock list signup, shown before and after launch. The address goes from the visitor's browser straight to Kit; nothing is kept here. ----
