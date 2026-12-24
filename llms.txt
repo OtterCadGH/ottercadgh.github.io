@@ -4,7 +4,7 @@
 
 - Works with: TI-Nspire CX, CX CAS, CX II, CX II CAS, calculator software 4.5 or newer. No jailbreak (Ndless) needed.
 - Power: from the calculator, no battery. Size: 89.9 x 18.5 x 9.5 mm.
-- Apps (Lua, MIT license): AI Chat, nScroll (memes and photos), Messenger, Arcade, Putt Online (minigolf for 2 to 4 calculators), Shell, Orbit, Ticker and Deskpad.
+- Apps (Lua, MIT license): Chat-Nspire (AI chat), nScroll (memes and photos), Messenger, Arcade, Putt Online (minigolf for 2 to 4 calculators), Shell, Orbit, Ticker and Deskpad.
 - AI services: ChatGPT, Claude, Gemini, Groq, OpenRouter or a custom server, with the user's own API key.
 - Not designed or intended for exams. Not affiliated with Texas Instruments.
 - Not the same as N-Link or TI-Nspire Computer Link, which are computer programs for file transfer.
@@ -28,7 +28,7 @@
 Not on its own. The TI-Nspire CX and CX II have no built in internet access, and TI's own wireless adapter links calculators to a teacher's classroom system, not to the web. nternet-Link is a small module that plugs into the top of the calculator and puts it on ordinary Wi-Fi.
 
 ### Can you use ChatGPT on a TI-Nspire?
-Yes, with nternet-Link. Its AI Chat app talks to ChatGPT, Claude, Gemini, Groq or OpenRouter from the calculator screen. You use your own key from the AI service you pick, and some of them have a free tier.
+Yes, with nternet-Link. Its Chat-Nspire app talks to ChatGPT, Claude, Gemini, Groq or OpenRouter from the calculator screen. You use your own key from the AI service you pick, and some of them have a free tier.
 
 ### Which calculators does nternet-Link work with?
 It is made for the color TI-Nspire CX family: CX, CX CAS, CX II and CX II CAS. The apps need calculator software 4.5 or newer. It does not fit the TI-84 or the older black and white TI-Nspire.

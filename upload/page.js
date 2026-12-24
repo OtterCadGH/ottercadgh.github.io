@@ -158,7 +158,7 @@
     if (a.note) body.append(el("p", { className: "note", textContent: a.note }));
     body.append(acts); const li = el("li", { className: "card" }); if (a.img) li.append(el("img", { src: a.img, alt: "", width: 636, height: 424, loading: "lazy" })); li.append(body); return li;
   }
-  function drawApps() { for (const k of ["standard", "link", "ndless"]) $("list-" + k).replaceChildren(...apps.filter(a => (a.kind || "link") === k).map(card)); refresh(); }
+  function drawApps() { for (const k of ["standard", "link", "ndless"]) $("list-" + k).replaceChildren(...apps.filter(a => (a.kind || "link") === k).map(card)); $("list-ai").replaceChildren(...apps.filter(a => a.ai).map(card)); refresh(); }
 
   /* ---- Ndless ---- */
   const chosen = () => NDLESS.find(n => n.os === $("osPick").value);

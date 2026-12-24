@@ -1,15 +1,16 @@
 [
  {
-  "title": "AI Chat",
-  "file": "AI_Chat.tns",
-  "size": 51492,
-  "sha256": "cdee77a17426362d711da8ad03688f04e61aca8a20b0f853db7e5d15f995ddec",
+  "title": "Chat-Nspire",
+  "file": "Chat-Nspire.tns",
+  "size": 51494,
+  "sha256": "073a6892a526b4d52cb909dbf9f043f20f511c45f82d0cbebcf25d9c0a5747b1",
   "blurb": "Ask questions and read worked steps.",
   "solo": false,
   "author": "OtterCAD",
   "link": "https://github.com/OtterCadGH",
+  "ai": true,
   "kind": "link",
-  "img": "img/ai_chat.webp"
+  "img": "img/chat-nspire.webp"
  },
  {
   "title": "nScroll",
