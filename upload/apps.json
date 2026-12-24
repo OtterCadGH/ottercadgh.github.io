@@ -123,6 +123,30 @@
   "img": "img/calc_empire.webp"
  },
  {
+  "title": "Ndless Flight",
+  "file": "flightsim.tns",
+  "files": [
+   "flightsim.tns",
+   "earth_tiles.tns",
+   "airports.tns",
+   "landmarks.tns"
+  ],
+  "need": [
+   "flightsim.tns",
+   "earth_tiles.tns"
+  ],
+  "get": "https://github.com/nebulachicken/Nspire-Flight-Simulator/releases/tag/v1",
+  "dir": "/Ndless apps/Ndless Flight",
+  "only": "cx2",
+  "tab": "standard",
+  "blurb": "A 3D flight sim over the whole Earth, with five aircraft and about 48,000 real airports.",
+  "note": "CX II only. Four files, about 28 MB",
+  "kind": "ndless",
+  "author": "guadeloupe",
+  "link": "https://github.com/nebulachicken",
+  "img": "img/ndless_flight.webp"
+ },
+ {
   "title": "Units",
   "file": "Units.tns",
   "size": 13463,

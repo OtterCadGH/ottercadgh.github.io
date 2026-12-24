@@ -106,7 +106,7 @@
   };
   const urlOf = a => a.path || "apps/" + a.file, nice = dir => dir.slice(1).replace("/", ", then ");
   async function folder(dir) { let so = ""; for (const part of dir.split("/").filter(Boolean)) { so += "/" + part; try { await calc.mkdir(so); } catch (e) { if (e.code !== "EXISTS") throw e; } } return dir; }
-  const wrongModel = a => { if (a.only === "cx" && calc.cx2) { say(a.title + " is only for the original CX. It is not made for a CX II.", "bad"); return true; } return false; };
+  const wrongModel = a => { if (a.only === "cx" && calc.cx2) { say(a.title + " is only for the original CX. It is not made for a CX II.", "bad"); return true; } if (a.only === "cx2" && !calc.cx2) { say(a.title + " needs a CX II. It does not run on the original CX.", "bad"); return true; } return false; };
   function sendApp(a) {
     job(async () => {
       if (wrongModel(a)) return;
@@ -128,6 +128,25 @@
       await open(dir); say(a.title + " is on your calculator, in the " + nice(dir) + " folder." + (a.dir === "/ndless/startup" ? " Restart the calculator with Ndless installed to run it." : " Start Ndless before you open it."), "good"); count("Upload: " + a.title);
     });
   }
+  /* The same, for an app made of several files that have to sit in one folder */
+  function sendSet(a, list) {
+    if (!calc) return say("Connect a calculator first.", "bad");
+    const picked = a.files.map(name => ({ name, file: [...list].find(f => f.name.toLowerCase() === name.toLowerCase()) })).filter(p => p.file);
+    if (!picked.length) return say("Choose the .tns files you downloaded: " + a.files.join(", ") + ".", "bad");
+    job(async () => {
+      if (wrongModel(a)) return;
+      const dir = a.dir || DIRS[a.kind]; let there = [];
+      try { there = (await calc.list(dir)).map(x => x.name.toLowerCase()); } catch (e) { if (e.code !== "NOT_FOUND") throw e; }
+      const missing = a.need.filter(n => !there.includes(n) && !picked.some(p => p.name === n));
+      if (missing.length) return say(a.title + " also needs " + missing.join(" and ") + ". Choose all the files together.", "bad");
+      const size = picked.filter(p => !there.includes(p.name)).reduce((n, p) => n + p.file.size, 0), { free } = await calc.info();
+      if (size > free) return say(a.title + " needs " + kb(size) + ", but the calculator has " + kb(free) + " free.", "bad");
+      await folder(dir); let n = 0;
+      for (const p of picked) if (await put(dir, p.name, new Uint8Array(await p.file.arrayBuffer()))) n++;
+      await open(dir); if (!n) return say("");
+      say(a.title + " is on your calculator, " + n + (n === 1 ? " file" : " files") + " in the " + nice(dir) + " folder. Start Ndless, then open " + a.file.replace(/\.tns$/, "") + ".", "good"); count("Upload: " + a.title);
+    });
+  }
   const TIPS = {
     link: ["nternet-Link", "This app needs an nternet-Link, a small Wi-Fi module that plugs into the top of the calculator. Without one it opens, but it cannot connect."],
     solo: ["Works on its own", "Works on any TI-Nspire CX or CX II. The online parts need an nternet-Link."],
@@ -144,8 +163,8 @@
     const acts = el("span", { className: "acts" });
     if (a.get) {
       const g = el("a", { href: a.get, target: "_blank", rel: "noopener", textContent: "1. Get it" }); g.setAttribute("aria-label", "Get " + a.title + " from its author, opens in a new tab");
-      const pick = el("input", { type: "file", hidden: true }); pick.onchange = () => { if (pick.files[0]) sendOwn(a, pick.files[0]); pick.value = ""; };
-      const b = el("button", { type: "button", className: "send", textContent: "2. Send the file", onclick: () => pick.click() }); b.dataset.calc = ""; b.setAttribute("aria-label", "Choose the " + a.title + " file you downloaded and send it");
+      const pick = el("input", { type: "file", hidden: true, multiple: !!a.files }); pick.onchange = () => { if (pick.files[0]) a.files ? sendSet(a, pick.files) : sendOwn(a, pick.files[0]); pick.value = ""; };
+      const b = el("button", { type: "button", className: "send", textContent: a.files ? "2. Send the files" : "2. Send the file", onclick: () => pick.click() }); b.dataset.calc = ""; b.setAttribute("aria-label", "Choose the " + a.title + (a.files ? " files" : " file") + " you downloaded and send " + (a.files ? "them" : "it"));
       acts.append(g, pick, b);
     } else {
       const d = el("a", { href: urlOf(a), download: a.file, textContent: "Download" }); d.setAttribute("aria-label", "Download " + a.title + " as a .tns file");
@@ -158,7 +177,7 @@
     if (a.note) body.append(el("p", { className: "note", textContent: a.note }));
     body.append(acts); const li = el("li", { className: "card" }); if (a.img) li.append(el("img", { src: a.img, alt: "", width: 636, height: 424, loading: "lazy" })); li.append(body); return li;
   }
-  function drawApps() { for (const k of ["standard", "link", "ndless"]) $("list-" + k).replaceChildren(...apps.filter(a => (a.kind || "link") === k).map(card)); $("list-ai").replaceChildren(...apps.filter(a => a.ai).map(card)); refresh(); }
+  function drawApps() { for (const k of ["standard", "link", "ndless"]) $("list-" + k).replaceChildren(...apps.filter(a => (a.tab || a.kind || "link") === k).map(card)); $("list-ai").replaceChildren(...apps.filter(a => a.ai).map(card)); refresh(); }
 
   /* ---- Ndless ---- */
   const chosen = () => NDLESS.find(n => n.os === $("osPick").value);
