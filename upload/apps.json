@@ -138,7 +138,6 @@
   "get": "https://github.com/nebulachicken/Nspire-Flight-Simulator/releases/tag/v1",
   "dir": "/Ndless apps/Ndless Flight",
   "only": "cx2",
-  "tab": "standard",
   "blurb": "A 3D flight sim over the whole Earth, with five aircraft and about 48,000 real airports.",
   "note": "CX II only. Four files, about 28 MB",
   "kind": "ndless",
