@@ -109,6 +109,20 @@
   "img": "img/deskpad.webp"
  },
  {
+  "title": "Calc Empire",
+  "file": "Calc_Empire.tns",
+  "size": 33108,
+  "sha256": "8bfe28ace980ce299fcca50e71c206d862884863cc41fe1543a5a62c7edb75eb",
+  "blurb": "Build a lemonade stand into an empire across five cities.",
+  "solo": true,
+  "author": "cantuadrian",
+  "link": "https://github.com/cantuadrian",
+  "lic": "MIT license",
+  "kind": "standard",
+  "dir": "/Community apps",
+  "img": "img/calc_empire.webp"
+ },
+ {
   "title": "Units",
   "file": "Units.tns",
   "size": 13463,
