@@ -42,7 +42,7 @@ No. It runs from the calculator's own power.
 No. nternet-Link is not designed or intended for exams. Take it off and follow your school's and the exam's rules.
 
 ### When can I buy nternet-Link, and what does it cost?
-It is coming soon, and the price has not been announced. Join the restock list at the bottom of the home page and you will get an email when the first batch is ready and every time it is back in stock. The apps are free and open source today.
+It is coming soon, and the price has not been announced. Join the restock list on the home page and you will get an email when the first batch is ready and every time it is back in stock. The apps are free and open source today.
 
 ### Why is it spelled nternet-Link?
 The missing i is on purpose. The Nspire is a play on "inspire" without its first letter, and community projects follow suit. Say it like "internet link".
