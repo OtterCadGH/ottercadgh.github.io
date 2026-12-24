@@ -7,7 +7,9 @@
   "blurb": "Ask questions and read worked steps.",
   "solo": false,
   "author": "OtterCAD",
-  "link": "https://github.com/OtterCadGH"
+  "link": "https://github.com/OtterCadGH",
+  "kind": "link",
+  "img": "img/ai_chat.webp"
  },
  {
   "title": "nScroll",
@@ -17,17 +19,21 @@
   "blurb": "Live memes, photos and text posts.",
   "solo": false,
   "author": "OtterCAD",
-  "link": "https://github.com/OtterCadGH"
+  "link": "https://github.com/OtterCadGH",
+  "kind": "link",
+  "img": "img/nscroll.webp"
  },
  {
   "title": "Arcade",
   "file": "Arcade.tns",
   "size": 23174,
   "sha256": "df0e2ee695ea1d13f28c81403a463ed6d8c9a01826ecbe06ba1250b4e5f56457",
-  "blurb": "Pong, Tic Tac Toe, Connect 4 and Battleship. Play the calculator, or a friend over Wi-Fi.",
+  "blurb": "Pong, Tic Tac Toe, Connect 4 and Battleship. Play the calculator, or a friend over Wi-Fi with nternet-Link.",
   "solo": true,
   "author": "OtterCAD",
-  "link": "https://github.com/OtterCadGH"
+  "link": "https://github.com/OtterCadGH",
+  "kind": "link",
+  "img": "img/arcade.webp"
  },
  {
   "title": "Messenger",
@@ -37,7 +43,9 @@
   "blurb": "Chat rooms between calculators.",
   "solo": false,
   "author": "OtterCAD",
-  "link": "https://github.com/OtterCadGH"
+  "link": "https://github.com/OtterCadGH",
+  "kind": "link",
+  "img": "img/messenger.webp"
  },
  {
   "title": "Ticker",
@@ -47,7 +55,9 @@
   "blurb": "Live market prices and charts.",
   "solo": false,
   "author": "OtterCAD",
-  "link": "https://github.com/OtterCadGH"
+  "link": "https://github.com/OtterCadGH",
+  "kind": "link",
+  "img": "img/ticker.webp"
  },
  {
   "title": "Orbit",
@@ -57,7 +67,9 @@
   "blurb": "Follow the space station on a map.",
   "solo": false,
   "author": "OtterCAD",
-  "link": "https://github.com/OtterCadGH"
+  "link": "https://github.com/OtterCadGH",
+  "kind": "link",
+  "img": "img/orbit.webp"
  },
  {
   "title": "Shell",
@@ -67,7 +79,9 @@
   "blurb": "A terminal for your own remote computers.",
   "solo": false,
   "author": "OtterCAD",
-  "link": "https://github.com/OtterCadGH"
+  "link": "https://github.com/OtterCadGH",
+  "kind": "link",
+  "img": "img/shell.webp"
  },
  {
   "title": "Deskpad",
@@ -77,6 +91,184 @@
   "blurb": "Bluetooth mouse and keyboard.",
   "solo": false,
   "author": "OtterCAD",
-  "link": "https://github.com/OtterCadGH"
+  "link": "https://github.com/OtterCadGH",
+  "kind": "link",
+  "img": "img/deskpad.webp"
+ },
+ {
+  "title": "Units",
+  "file": "Units.tns",
+  "size": 13221,
+  "sha256": "2082eca2e3e30c7e0bded511a7908e6893ebcc8c18da520fe347958a5861ab45",
+  "blurb": "Type any measurement and see it in everything else. Over 250 units.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/units.webp"
+ },
+ {
+  "title": "Cast",
+  "file": "Cast.tns",
+  "size": 11278,
+  "sha256": "641981ac5804898e4e7e79f23daa75996881a26df75f6f5e01373a411d638a89",
+  "blurb": "Fishing. 24 fish, four spots, and better gear as you earn it.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/cast.webp"
+ },
+ {
+  "title": "Putt",
+  "file": "Putt.tns",
+  "size": 10653,
+  "sha256": "2c4538a6088f242f1f74cd630503112dc1282c973d2dca4968aa2a7ab4b7761e",
+  "blurb": "18 holes of minigolf for one to four players.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/putt.webp"
+ },
+ {
+  "title": "Pocket Pet",
+  "file": "Pocket_Pet.tns",
+  "size": 14622,
+  "sha256": "b987742dede40c7f25ed221a0f04376d50497d8afad319353e717195a2ff21ce",
+  "blurb": "Raise one of six animals. How you treat it decides what it becomes.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/pocket_pet.webp"
+ },
+ {
+  "title": "Hot Seat",
+  "file": "Hot_Seat.tns",
+  "size": 11137,
+  "sha256": "2603f165785fd89669a4cdb98108ad472ba589fd67d99a81ad192f2b6b515543",
+  "blurb": "Five two player games on one calculator.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/hot_seat.webp"
+ },
+ {
+  "title": "Fate",
+  "file": "Fate.tns",
+  "size": 8718,
+  "sha256": "c82cd0a895e3660581347cb13c6e2a61c0c3a4da174c891688f93e39fd0aab36",
+  "blurb": "Dice with any number of sides, a wheel, coins, names and teams.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/fate.webp"
+ },
+ {
+  "title": "Circuits",
+  "file": "Circuits.tns",
+  "size": 11565,
+  "sha256": "2b45c9febaab5cf6a7ad25a2666aeebf4da3f5e7f64b07374a5e48bb484f0767",
+  "blurb": "Build circuits and watch the current. Logic gates too.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/circuits.webp"
+ },
+ {
+  "title": "Shop",
+  "file": "Shop.tns",
+  "size": 10553,
+  "sha256": "40f423cfc7d9e83c89a2dc62ceab4d720a8a9588cc450b2c1889784ac49a7489",
+  "blurb": "Screws, drills, gauges, 3D print fits and quick shop math.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/shop.webp"
+ },
+ {
+  "title": "Cram",
+  "file": "Cram.tns",
+  "size": 9433,
+  "sha256": "cde78884162d34d14f2ef499a9c6d2f02f5487214a4073be43f4c99ce17a5493",
+  "blurb": "Flashcards that bring back the ones you miss.",
+  "solo": true,
+  "author": "OtterCAD",
+  "link": "https://github.com/OtterCadGH",
+  "kind": "standard",
+  "img": "img/cram.webp"
+ },
+ {
+  "title": "nPDF",
+  "file": "nPDF.tns",
+  "path": "ndless-apps/nPDF.tns",
+  "size": 1935892,
+  "sha256": "f23f6a8ac74e6ee38c94300c678d5368ff98e4ce5b9d1536c3c61e10fc4df44f",
+  "blurb": "Read PDF, EPUB, HTML and picture files. Name them like notes.pdf.tns.",
+  "note": "Version 0.4b, from 2016",
+  "kind": "ndless",
+  "author": "Legimet",
+  "link": "https://github.com/legimet/nPDF",
+  "lic": "GPL v3",
+  "src": "https://github.com/legimet/nPDF"
+ },
+ {
+  "title": "nMedia Player",
+  "file": "_nMedia.tns",
+  "path": "ndless-apps/nMedia.tns",
+  "size": 3689732,
+  "sha256": "53a340f292e659df83a53fd6192c720f284dc64739f083f5f1f8f3abcfc18f5e",
+  "blurb": "Plays video and music. Videos need converting first with its free encoder.",
+  "note": "Sound needs USB audio",
+  "kind": "ndless",
+  "author": "GigaZelensky",
+  "link": "https://github.com/GigaZelensky/Nspire-MediaPlayer-Ndless",
+  "lic": "GPL v3",
+  "src": "https://github.com/GigaZelensky/Nspire-MediaPlayer-Ndless"
+ },
+ {
+  "title": "Nover 3",
+  "file": "nover.tns",
+  "get": "https://tiplanet.org/forum/archives_voir.php?id=19595",
+  "dir": "/ndless/startup",
+  "only": "cx",
+  "blurb": "Finds the fastest speed your calculator can run at and keeps it there after every restart.",
+  "note": "Original CX only, not CX II",
+  "kind": "ndless",
+  "author": "critor",
+  "link": "https://tiplanet.org/forum/archives_voir.php?id=19595",
+  "warn": "Nover runs the processor faster than TI set it, so use it at your own risk. The first restart can freeze while it searches: if it does, press the reset button and let it carry on. To undo it, delete nover.tns from the ndless/startup folder and restart."
+ },
+ {
+  "title": "crafti",
+  "file": "crafti.tns",
+  "get": "https://github.com/Vogtinator/crafti/releases",
+  "blurb": "A 3D block building world, with redstone.",
+  "kind": "ndless",
+  "author": "Vogtinator",
+  "link": "https://github.com/Vogtinator/crafti"
+ },
+ {
+  "title": "KhiCAS",
+  "get": "https://xcas.univ-grenoble-alpes.fr/calculatrices/en.html",
+  "file": "",
+  "blurb": "A full computer algebra system, on CAS and non CAS models.",
+  "kind": "ndless",
+  "author": "Bernard Parisse",
+  "link": "https://xcas.univ-grenoble-alpes.fr/calculatrices/en.html"
+ },
+ {
+  "title": "gbc4nspire",
+  "file": "gbc4nspire.tns",
+  "get": "https://ticalc.org/archives/files/fileinfo/426/42630.html",
+  "blurb": "Game Boy Color emulator. Bring games you own; it comes with none.",
+  "kind": "ndless",
+  "author": "calc84maniac",
+  "link": "https://ticalc.org/archives/files/fileinfo/426/42630.html"
  }
 ]
