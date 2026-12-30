@@ -3,7 +3,7 @@
 > nternet-Link is an open source Wi-Fi and Bluetooth module that plugs into the top of a TI-Nspire CX graphing calculator. It lets apps on the calculator use the internet: AI chat, messaging, online games, live data, memes and more. It is coming soon and not yet on sale. The spelling without the first i is intentional.
 
 - Works with: TI-Nspire CX, CX CAS, CX II, CX II CAS, calculator software 4.5 or newer. No jailbreak (Ndless) needed.
-- Power: from the calculator, no battery. Size: 89.9 x 18.5 x 9.5 mm.
+- Power: from the calculator, no battery. Size: 92 x 18.5 x 15.5 mm.
 - Apps (Lua, MIT license): Chat-Nspire (AI chat), nScroll (memes and photos), Messenger, Arcade, Putt Online (minigolf for 2 to 4 calculators), Shell, Orbit, Ticker and Deskpad.
 - AI services: ChatGPT, Claude, Gemini, Groq, OpenRouter or a custom server, with the user's own API key.
 - Not designed or intended for exams. Not affiliated with Texas Instruments.
